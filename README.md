@@ -46,31 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,417 · **Forks**: 174 · **Open issues**: 304 · **Contributors**: 102
+- **Stars**: 1,419 · **Forks**: 178 · **Open issues**: 304 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 9 · **Closed issues**: 250 · **Open issues**: 54 · **Commits**: 866
+- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 10 · **Closed issues**: 250 · **Open issues**: 54 · **Commits**: 866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 2 | 3 | 2 | 2 | 4 |
-| last60d | 2026-10-01 | 0 | 11 | 3 | 2 | 2 | 11 |
-| 90d | 2026-09-01 | 0 | 16 | 3 | 2 | 2 | 16 |
-| last180d | 2026-06-03 | 1 | 43 | 3 | 7 | 2 | 49 |
-| 360d | 2025-12-05 | 1 | 73 | 6 | 16 | 4 | 74 |
-| last720d | 2024-12-10 | 4 | 163 | 7 | 25 | 9 | 176 |
-
-## Distribution status
-
-Reported by **7** distros on [repology.org](https://repology.org/project/pip-audit). **2** are ✅ on the latest upstream release, **5** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Homebrew | `2.10.1` | ✅ latest |
-| Nix unstable | `2.10.1` | ✅ latest |
+| 30d | 2026-11-01 | 0 | 2 | 4 | 2 | 2 | 4 |
+| last60d | 2026-10-02 | 0 | 11 | 4 | 2 | 2 | 11 |
+| 90d | 2026-09-02 | 0 | 15 | 4 | 2 | 2 | 16 |
+| last180d | 2026-06-04 | 1 | 43 | 4 | 7 | 2 | 49 |
+| 360d | 2025-12-06 | 1 | 73 | 7 | 16 | 4 | 74 |
+| last720d | 2024-12-11 | 4 | 163 | 8 | 25 | 9 | 176 |
 
 ## Improve this data
 
@@ -81,4 +72,4 @@ Install metadata for pip-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:57:18Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:24:17Z._
