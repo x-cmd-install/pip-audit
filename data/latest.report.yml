@@ -7,7 +7,7 @@ about:
   latestVersion: "v2.10.1"
   latestRelease: "v2.10.1"
   latestPrerelease: "v0.0.1-rc.2"
-  collectedAt: 2026-12-01T18:23:49Z
+  collectedAt: 2026-12-02T22:11:34Z
 timeline:
   created: 2021-09-02
   lastCommit: 2026-11-19
@@ -15,7 +15,7 @@ timeline:
   lastRelease: 2026-06-10
   lastPrerelease: 2021-10-12
 popularity:
-  star: 1419
+  star: 1420
   watcher: 27
   fork: 178
   release: 63
@@ -28,7 +28,7 @@ language:
 totalBytes: 260304
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 2
     openPR: 4
@@ -36,7 +36,7 @@ recent:
     openIssue: 2
     commit: 4
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 11
     openPR: 4
@@ -44,7 +44,7 @@ recent:
     openIssue: 2
     commit: 11
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 15
     openPR: 4
@@ -52,7 +52,7 @@ recent:
     openIssue: 2
     commit: 16
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 1
     mergedPR: 43
     openPR: 4
@@ -60,7 +60,7 @@ recent:
     openIssue: 2
     commit: 49
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 1
     mergedPR: 73
     openPR: 7
@@ -68,9 +68,9 @@ recent:
     openIssue: 4
     commit: 74
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 4
-    mergedPR: 163
+    mergedPR: 162
     openPR: 8
     closedIssue: 25
     openIssue: 9
@@ -84,7 +84,7 @@ total:
   commit: 866
 ---
 path: /home/runner/.x-repo/github.com/pypa/pip-audit
-collectedAt: 2026-12-01T18:23:50Z
+collectedAt: 2026-12-02T22:11:35Z
 loc:
   Python:
     code: 5942
