@@ -50,18 +50,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 12 · **Closed issues**: 250 · **Open issues**: 54 · **Commits**: 866
+- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 10 · **Closed issues**: 250 · **Open issues**: 54 · **Commits**: 866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-08 | 0 | 2 | 6 | 2 | 2 | 3 |
-| last60d | 2026-10-09 | 0 | 11 | 6 | 2 | 2 | 11 |
-| 90d | 2026-09-09 | 0 | 13 | 6 | 2 | 2 | 13 |
-| last180d | 2026-06-11 | 0 | 38 | 6 | 7 | 2 | 39 |
-| 360d | 2025-12-13 | 1 | 72 | 9 | 16 | 4 | 74 |
-| last720d | 2024-12-18 | 4 | 161 | 10 | 25 | 9 | 175 |
+| 30d | 2026-11-09 | 0 | 1 | 4 | 2 | 2 | 3 |
+| last60d | 2026-10-10 | 0 | 11 | 4 | 2 | 2 | 11 |
+| 90d | 2026-09-10 | 0 | 13 | 4 | 2 | 2 | 13 |
+| last180d | 2026-06-12 | 0 | 38 | 4 | 7 | 2 | 39 |
+| 360d | 2025-12-14 | 1 | 72 | 7 | 16 | 4 | 74 |
+| last720d | 2024-12-19 | 4 | 160 | 8 | 25 | 9 | 175 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pip-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261208.yml` · 2026-12-08T11:19:27Z._
+_Snapshot: `data/card/261209.yml` · 2026-12-09T12:06:09Z._
