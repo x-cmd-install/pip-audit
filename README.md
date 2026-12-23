@@ -46,22 +46,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 1,430 · **Forks**: 192 · **Open issues**: 305 · **Contributors**: 102
+- **Stars**: 1,431 · **Forks**: 192 · **Open issues**: 306 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 11 · **Closed issues**: 250 · **Open issues**: 55 · **Commits**: 866
+- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 10 · **Closed issues**: 251 · **Open issues**: 55 · **Commits**: 866
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 4 | 2 | 2 | 0 |
-| last60d | 2026-10-23 | 0 | 6 | 5 | 2 | 3 | 8 |
-| 90d | 2026-09-23 | 0 | 12 | 5 | 2 | 3 | 11 |
-| last180d | 2026-06-25 | 0 | 37 | 5 | 7 | 3 | 37 |
-| 360d | 2025-12-27 | 1 | 67 | 8 | 16 | 5 | 69 |
-| last720d | 2025-01-01 | 4 | 159 | 9 | 25 | 10 | 172 |
+| 30d | 2026-11-23 | 0 | 0 | 3 | 3 | 2 | 0 |
+| last60d | 2026-10-24 | 0 | 6 | 4 | 3 | 3 | 8 |
+| 90d | 2026-09-24 | 0 | 12 | 4 | 3 | 3 | 11 |
+| last180d | 2026-06-26 | 0 | 37 | 4 | 6 | 3 | 37 |
+| 360d | 2025-12-28 | 1 | 67 | 7 | 17 | 5 | 69 |
+| last720d | 2025-01-02 | 4 | 158 | 8 | 26 | 10 | 172 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pip-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:56:17Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:27:31Z._
