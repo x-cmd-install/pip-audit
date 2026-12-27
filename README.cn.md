@@ -23,6 +23,16 @@ x install pip-audit
 | Makefile | 66 | 9 | 19 | 1 |
 | Markdown | 0 | 1,074 | 421 | 3 |
 
+## OpenSSF Scorecard 评分
+
+总评分: **8.4 / 10**
+
+评分最低的几项:
+
+- **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
+- **Fuzzing** (0/10) — project is not fuzzed
+- **Security-Policy** (0/10) — security policy file not detected
+
 ## 源代码
 
 - **上游仓库**: <https://github.com/pypa/pip-audit>
@@ -36,22 +46,22 @@ x install pip-audit
 
 ## 流行度
 
-- **Star**: 1,435 · **Fork**: 197 · **开放 issue**: 308 · **贡献者**: 102
+- **Star**: 1,435 · **Fork**: 196 · **开放 issue**: 309 · **贡献者**: 102
 
 ## 累计统计
 
-- **发布数**: 63 · **已合并 PR**: 729 · **开放 PR**: 11 · **已关闭 issue**: 252 · **开放 issue**: 56 · **提交数**: 866
+- **发布数**: 63 · **已合并 PR**: 729 · **开放 PR**: 11 · **已关闭 issue**: 253 · **开放 issue**: 56 · **提交数**: 866
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 0 | 0 | 3 | 2 | 2 | 0 |
-| last60d | 2026-10-27 | 0 | 5 | 5 | 4 | 4 | 8 |
-| 90d | 2026-09-27 | 0 | 11 | 5 | 4 | 4 | 11 |
-| last180d | 2026-06-29 | 0 | 36 | 5 | 7 | 4 | 37 |
-| 360d | 2025-12-31 | 1 | 67 | 8 | 18 | 6 | 69 |
-| last720d | 2025-01-05 | 4 | 158 | 9 | 27 | 11 | 171 |
+| 30d | 2026-11-27 | 0 | 0 | 3 | 3 | 2 | 0 |
+| last60d | 2026-10-28 | 0 | 3 | 5 | 5 | 4 | 8 |
+| 90d | 2026-09-28 | 0 | 11 | 5 | 5 | 4 | 11 |
+| last180d | 2026-06-30 | 0 | 35 | 5 | 8 | 4 | 37 |
+| 360d | 2026-01-01 | 1 | 67 | 8 | 19 | 6 | 69 |
+| last720d | 2025-01-06 | 4 | 157 | 9 | 28 | 11 | 171 |
 
 ## 改进这些数据
 
@@ -62,4 +72,4 @@ pip-audit 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261226.yml` · 2026-12-26T06:20:34Z._
+_数据快照: `data/card/261227.yml` · 2026-12-27T06:08:49Z._
