@@ -14,14 +14,14 @@ x install pip-audit
 
 ## Code insight
 
-Total: **6,229** lines of code across **67** files in the top 5 languages.
+Total: **5,887** lines of code across **65** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 5,942 | 446 | 1,367 | 55 |
-| Toml | 221 | 8 | 22 | 8 |
+| Python | 5,605 | 423 | 1,278 | 53 |
+| Toml | 216 | 8 | 22 | 8 |
 | Makefile | 66 | 9 | 19 | 1 |
-| Markdown | 0 | 1,074 | 421 | 3 |
+| Markdown | 0 | 1,083 | 425 | 3 |
 
 ## OpenSSF Scorecard
 
@@ -42,26 +42,26 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.10.1` (2026-06-10)
-- **Last commit**: 2026-11-19
+- **Last commit**: 2026-12-30
 
 ## Popularity
 
-- **Stars**: 1,436 · **Forks**: 202 · **Open issues**: 310 · **Contributors**: 102
+- **Stars**: 1,439 · **Forks**: 206 · **Open issues**: 310 · **Contributors**: 102
 
 ## Totals (cumulative)
 
-- **Releases**: 63 · **Merged PRs**: 729 · **Open PRs**: 11 · **Closed issues**: 255 · **Open issues**: 55 · **Commits**: 866
+- **Releases**: 63 · **Merged PRs**: 735 · **Open PRs**: 7 · **Closed issues**: 256 · **Open issues**: 54 · **Commits**: 872
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 0 | 2 | 5 | 1 | 0 |
-| last60d | 2026-10-31 | 0 | 2 | 5 | 7 | 3 | 4 |
-| 90d | 2026-10-01 | 0 | 11 | 5 | 7 | 3 | 11 |
-| last180d | 2026-07-03 | 0 | 35 | 5 | 10 | 3 | 36 |
-| 360d | 2026-01-04 | 1 | 67 | 8 | 21 | 5 | 68 |
-| last720d | 2025-01-09 | 4 | 157 | 9 | 30 | 10 | 170 |
+| 30d | 2026-12-01 | 0 | 4 | 0 | 6 | 0 | 6 |
+| last60d | 2026-11-01 | 0 | 8 | 1 | 8 | 2 | 10 |
+| 90d | 2026-10-02 | 0 | 17 | 1 | 8 | 2 | 17 |
+| last180d | 2026-07-04 | 0 | 41 | 1 | 11 | 2 | 42 |
+| 360d | 2026-01-05 | 1 | 72 | 4 | 22 | 4 | 74 |
+| last720d | 2025-01-10 | 4 | 161 | 5 | 31 | 9 | 176 |
 
 ## Improve this data
 
@@ -72,4 +72,4 @@ Install metadata for pip-audit lives in the [x-cmd/install](https://github.com/x
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:56:14Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:57:59Z._
